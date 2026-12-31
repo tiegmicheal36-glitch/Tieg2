@@ -1,6 +1,6 @@
 # Mount Zion City — Frontend
 
-React + TypeScript + Vite frontend for Mount Zion City. The authentication experience is a full-page mobile-first interface with Login and Sign Up tabs. Forgot Password is a small secondary link under the password field.
+React + TypeScript + Vite app for Mount Zion City. It opens directly to the guest-accessible app overview. Login and Sign Up screens are not exposed in this version and can be added later.
 
 ## Local setup
 
@@ -10,7 +10,7 @@ React + TypeScript + Vite frontend for Mount Zion City. The authentication exper
 4. Run `npm run dev`.
 5. Run `npm run build` before deployment.
 
-## Authentication API
+## Authentication API (not exposed in the app yet)
 
 - `POST /auth/register`
 - `POST /auth/login`
