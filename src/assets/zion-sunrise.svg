@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="600" y1="0" x2="600" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#E9D9B6"/><stop offset="1" stop-color="#FCF8EF"/></linearGradient>
+    <linearGradient id="hill" x1="600" y1="270" x2="600" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#B99653"/><stop offset="1" stop-color="#6F7656"/></linearGradient>
+  </defs>
+  <rect width="1200" height="560" fill="url(#sky)"/>
+  <circle cx="860" cy="170" r="86" fill="#FFF8E7"/>
+  <circle cx="860" cy="170" r="124" stroke="#FFFDF7" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M0 390 220 300l164 79 222-150 218 154 154-98 222 110v165H0V390Z" fill="#D1BE91"/>
+  <path d="m0 435 222-84 190 93 194-143 232 135 173-93 189 72v145H0V435Z" fill="url(#hill)"/>
+  <path d="M600 231v126m-47-82h94" stroke="#FFF9E9" stroke-linecap="round" stroke-width="11"/>
+  <path d="M0 480c183-39 323 23 480-1 179-28 315 28 457 2 104-19 180-7 263 9v70H0v-80Z" fill="#697354" fill-opacity=".8"/>
+  <path d="M0 0h1200v560H0z" fill="#FFFDF8" fill-opacity=".08"/>
+</svg>

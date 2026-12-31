@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" fill="none">
+  <defs><linearGradient id="bg" x1="380" y1="0" x2="380" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#E8DFCB"/><stop offset="1" stop-color="#F9F6EF"/></linearGradient></defs>
+  <rect width="760" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="586" cy="116" r="55" fill="#FFF3D8"/>
+  <path d="M0 355c168-47 242-23 369 8 119 29 230-44 391-22v179H0V355Z" fill="#B6B092"/>
+  <path d="m174 247 205-139 205 139v190H174V247Z" fill="#F9F5EA" stroke="#A88C56" stroke-width="9" stroke-linejoin="round"/>
+  <path d="m139 259 240-163 240 163" stroke="#8D7647" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M321 437V294c0-32 26-58 58-58s58 26 58 58v143" fill="#D6C69E" stroke="#A88C56" stroke-width="8"/>
+  <path d="M215 291h67v66h-67zm218 0h67v66h-67z" fill="#D6E1DE" stroke="#A88C56" stroke-width="7"/>
+  <path d="M249 291v66m-34-33h67m184-33v66m-33-33h66" stroke="#A88C56" stroke-width="5"/>
+  <path d="M102 430c6-59 37-95 72-95s66 36 72 95m340 0c6-59 37-95 72-95s66 36 72 95" fill="#7E896B"/>
+</svg>
